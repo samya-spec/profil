@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Réseau Social - Profil</title>
+    <link rel="stylesheet" href="style_de_page_de_profil.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   
+</head>
+<body>
+    <!-- Header avec navigation -->
+    <header>
+        <div class="container header-content">
+            <div class="logo"><i class="fa-solid fa-crow"></i> Unitalk</div>
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#"><i class="fas fa-home"></i> Accueil</a></li>
+                    <li><a href="#"><i class="fas fa-bell"></i> Notifications</a></li>
+                    <li><a href="#"><i class="bi bi-person-fill"></i>Profil</a></li>
+                    <li><a href="#"><i class="fas fa-envelope"></i> Messages</a></li>
+                    <li><a href="#"><i class="fas fa-users"></i> Communautés</a></li>
+                </ul>
+            </nav>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Mobile -->
+    <nav class="mobile-nav">
+        <button class="close-menu"><i class="fas fa-times"></i></button>
+        <ul>
+            <li><a href="#"><i class="fas fa-home"></i> Accueil</a></li>
+            <li><a href="#"><i class="fas fa-bell"></i> Notifications</a></li>
+            <li><a href="#"><i class="fas fa-envelope"></i> Messages</a></li>
+            <li><a href="#"><i class="fas fa-users"></i> Communautés</a></li>
+            <li><a href="#"><i class="fas fa-user"></i> Mon Profil</a></li>
+            <li><a href="#"><i class="fas fa-cog"></i> Paramètres</a></li>
+            <li><a href="#"><i class="fas fa-sign-out-alt"></i> Déconnexion</a></li>
+        </ul>
+    </nav>
+
+    <div class="overlay"></div>
+
+    <!-- Contenu principal -->
+    <main class="container profile">
+        <!-- En-tête du profil -->
+        <section class="profile-header">
+            <div class="profile-info">
+                <div class="profile-details">
+                    <h1>Samuel Yao</h1>
+                    <p>Mathématiques appliquees</p>
+                      <div class="photo">
+                        <img src="profil.jpg" alt="">
+                      </div>
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat-number">0</div>
+                            <div class="stat-label">Publications</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">0</div>
+                            <div class="stat-label">Abonnés</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">0</div>
+                            <div class="stat-label">Abonnements</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contenu du profil -->
+        <section class="profile-content">
+            <div class="tabs">
+                <div class="tab active">Publications</div>
+                <div class="tab">Amis</div>
+                <div class="tab">Evènements</div>
+            </div>
+
+            <div class="posts-grid">
+                <!-- Post 1 -->
+                <div class="post">
+                     <div class="post-content">
+                        <img src="https://images.unsplash.com/photo-1682687221363-72518513620e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Post image">
+                        <h3>Sunset Vibes 🌅</h3>
+                        <p>Un coucher de soleil magnifique capturé hier soir. La nature nous réserve de belles surprises!</p>
+                        <div class="post-actions">
+                            <div class="post-action">
+                                <i class="fas fa-heart"></i>
+                                <span>128</span>
+                            </div>
+                            <div class="post-action">
+                                <i class="fas fa-comment"></i>
+                                <span>24</span>
+                            </div>
+                            <div class="post-action">
+                                <i class="fas fa-share"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="post">
+                    <img src="https://images.unsplash.com/photo-1695653423033-8b5bd36ad11c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Post image">
+                    <div class="post-content">
+                        <h3>Nouveau projet!</h3>
+                        <p>Je viens de terminer ce sur quoi je travaillais depuis plusieurs semaines. Quel soulagement!</p>
+                        <div class="post-actions">
+                            <div class="post-action">
+                                <i class="fas fa-heart"></i>
+                                <span>89</span>
+                            </div>
+                            <div class="post-action">
+                                <i class="fas fa-comment"></i>
+                                <span>15</span>
+                            </div>
+                            <div class="post-action">
+                                <i class="fas fa-share"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="post">
+                    <img src="https://images.unsplash.com/photo-1695908747927-6c1931ef7cc4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Post image">
+                    <div class="post-content">
+                        <h3>Weekend hiking</h3>
+                        <p>Rien de mieux qu'une randonnée en montagne pour se vider la tête et se reconnecter avec la nature.</p>
+                        <div class="post-actions">
+                            <div class="post-action">
+                                <i class="fas fa-heart"></i>
+                                <span>204</span>
+                            </div>
+                            <div class="post-action">
+                                <i class="fas fa-comment"></i>
+                                <span>32</span>
+                            </div>
+                            <div class="post-action">
+                                <i class="fas fa-share"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Gestion du menu hamburger
+        const hamburger = document.querySelector('.hamburger');
+        const mobileNav = document.querySelector('.mobile-nav');
+        const closeMenu = document.querySelector('.close-menu');
+        const overlay = document.querySelector('.overlay');
+
+        hamburger.addEventListener('click', () => {
+            mobileNav.classList.add('active');
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        closeMenu.addEventListener('click', closeMobileMenu);
+        overlay.addEventListener('click', closeMobileMenu);
+
+        function closeMobileMenu() {
+            mobileNav.classList.remove('active');
+            overlay.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Changement d'onglets
+        const tabs = document.querySelectorAll('.tab');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
